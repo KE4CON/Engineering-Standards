@@ -1,0 +1,95 @@
+{
+  "note": "Every picture in the GitHub Guide (DOCUMENTATION.md, 'Screenshots'). AUTO = made by python docs/screenshots/capture.py from PUBLIC pages of this repository, signed out. LIVE = needs the owner's signed-in account; the owner captures it. PHOTO = another program or device; the owner captures it. Never capture billing amounts, private repository names, email addresses or other personal details.",
+  "shots": [
+    {
+      "file": "repo-home.png",
+      "kind": "AUTO",
+      "guide": "github-guide",
+      "chapter": "Finding your way around the busy pages",
+      "url": "https://github.com/KE4CON/Engineering-Standards",
+      "shows": "The repository's front page with four spots circled: 1 Pull requests tab, 2 Actions tab, 3 the branch button (main), 4 the check mark of the latest change.",
+      "marks": [
+        {"css": "a#pull-requests-tab, nav[aria-label='Repository'] a[href$='/pulls']", "pad": 6},
+        {"css": "a#actions-tab, nav[aria-label='Repository'] a[href$='/actions']", "pad": 6},
+        {"css": "button[aria-label*='branch' i], #branch-picker-repos-header-ref-selector, button:has-text('main')", "pad": 6},
+        {"css": "[data-testid='checks-status-badge-icon']", "pad": 10}
+      ]
+    },
+    {
+      "file": "pr-page.png",
+      "kind": "AUTO",
+      "guide": "github-guide",
+      "chapter": "Finding your way around the busy pages",
+      "url": "https://github.com/KE4CON/Engineering-Standards/pull/15",
+      "shows": "A finished (merged) pull request with four spots circled: 1 its state badge, 2 the Checks tab, 3 the Files changed tab, 4 the line that says the checks passed.",
+      "marks": [
+        {"css": "span[class*='StateLabel'], span.State", "pad": 6},
+        {"css": "a[href$='/checks']", "pad": 6},
+        {"css": "a[href$='/files']", "pad": 6},
+        {"text": "check passed", "pad": 3}
+      ]
+    },
+    {
+      "file": "actions-page.png",
+      "kind": "AUTO",
+      "guide": "github-guide",
+      "chapter": "Finding your way around the busy pages",
+      "url": "https://github.com/KE4CON/Engineering-Standards/actions",
+      "shows": "The Actions (checks) page with three spots circled: 1 the green check of the newest run, 2 its title (which change it checked), 3 the branch it ran on.",
+      "marks": [
+        {"css": "svg.octicon-check-circle-fill", "pad": 8},
+        {"css": "a[href*='/actions/runs/']", "pad": 4, "badge": "right"},
+        {"css": "a[class*='BranchName'], a.branch-name", "pad": 6}
+      ]
+    },
+    {
+      "file": "pr-open-merge-box.png",
+      "kind": "LIVE",
+      "guide": "github-guide",
+      "chapter": "Your routine working with Claude",
+      "shows": "An OPEN pull request in a public repository, signed in, scrolled to the bottom box: the green check line and the Merge pull request button. Circle 1 the checks line, 2 the Merge pull request button, 3 the Ready for review button if it is still a draft."
+    },
+    {
+      "file": "settings-merge.png",
+      "kind": "LIVE",
+      "guide": "github-guide",
+      "chapter": "One-time setup",
+      "shows": "A public repository's Settings, General page, scrolled to the Pull Requests section: circle Allow merge commits (ticked), the squash and rebase boxes (unticked) and Automatically delete head branches (ticked)."
+    },
+    {
+      "file": "settings-2fa.png",
+      "kind": "LIVE",
+      "guide": "github-guide",
+      "chapter": "One-time setup",
+      "shows": "Settings, Password and authentication, the Two-factor authentication section. Hide any phone number or recovery details."
+    },
+    {
+      "file": "settings-notifications.png",
+      "kind": "LIVE",
+      "guide": "github-guide",
+      "chapter": "One-time setup",
+      "shows": "Notification settings, the Participating and Watching sections and the Actions section. Hide the email address."
+    },
+    {
+      "file": "budgets.png",
+      "kind": "LIVE",
+      "guide": "github-guide",
+      "chapter": "Money and minutes",
+      "shows": "The Budgets and alerts page with the New budget button circled. No amounts, card details or usage figures may be visible."
+    },
+    {
+      "file": "desktop-main.png",
+      "kind": "PHOTO",
+      "guide": "github-guide",
+      "chapter": "GitHub Desktop",
+      "shows": "GitHub Desktop's main window with this public repository open: circle 1 Current repository, 2 Current branch (main), 3 Fetch origin. No private repository names in the list."
+    },
+    {
+      "file": "ipad-app.png",
+      "kind": "PHOTO",
+      "guide": "github-guide",
+      "chapter": "Tips and tricks",
+      "shows": "The GitHub app on the iPad showing the Inbox (notifications) for public repositories only."
+    }
+  ]
+}

@@ -1,0 +1,126 @@
+{
+ "order": 410,
+ "chapter": {
+  "title": "Tips and tricks",
+  "subtitle": "Pins, the notifications inbox, search, keyboard shortcuts and the iPad app",
+  "acronyms": [
+   "PR"
+  ],
+  "blocks": [
+   {
+    "callout": {
+     "kind": "note",
+     "label": "In a nutshell",
+     "text": "Pin your projects so they are one click away, read notifications in the inbox instead of email, use search to find any pull request, learn three keyboard shortcuts, and use the GitHub app on your iPad to check and merge from the couch."
+    }
+   },
+   {
+    "h1": "Pin your projects"
+   },
+   {
+    "steps": [
+     "Click your picture at the top right, then **Your profile**.",
+     "In the **Popular repositories** (or **Pinned**) area, click **Customize your pins**.",
+     "Tick up to six projects and click **Save pins**. They now show first on your profile."
+    ]
+   },
+   {
+    "h1": "The notifications inbox"
+   },
+   {
+    "p": "Click the bell (or inbox) icon at the top right. Every mention, review request and failed check is listed there. Click one to open it; click **Done** to clear it. This is calmer than email: one list, cleared as you go."
+   },
+   {
+    "h1": "Search"
+   },
+   {
+    "bullets": [
+     "On a repository's **Pull requests** page, the search box already says `is:pr is:open`. Remove `is:open` to see finished ones too, then type a word from the title.",
+     "The **Search** box at the top of every page searches all of GitHub; to stay inside one project, start from that project's page.",
+     "Type **is:merged** in the pull request search box to list only finished, merged pull requests."
+    ]
+   },
+   {
+    "h1": "Keyboard shortcuts (on a computer)"
+   },
+   {
+    "table": {
+     "headers": [
+      "Press",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "**?**",
+       "Shows every shortcut for the page you are on."
+      ],
+      [
+       "**/** or **S**",
+       "Jumps to the search box."
+      ],
+      [
+       "**G** then **P**",
+       "Goes to the repository's Pull requests."
+      ],
+      [
+       "**G** then **A**",
+       "Goes to the repository's Actions (checks)."
+      ],
+      [
+       "**G** then **C**",
+       "Goes back to the repository's code (front page)."
+      ],
+      [
+       "**T**",
+       "Finds a file by typing part of its name."
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "The GitHub app on your iPad or phone"
+   },
+   {
+    "p": "The free **GitHub Mobile** app (App Store) shows your notifications, pull requests and checks, and can merge a pull request. It is also the easiest second proof for two-factor sign-in."
+   },
+   {
+    "image": {
+     "path": "../internal/screenshots/ipad-app.png",
+     "caption": "The GitHub app on the iPad. (Picture to be taken by the owner.)"
+    }
+   },
+   {
+    "p": "Read this guide on the iPad, too: open its web page in Safari, tap the **Share** button, then **Add to Home Screen**. It then opens like an app and works without internet once it has been opened."
+   },
+   {
+    "h1": "Troubleshooting"
+   },
+   {
+    "table": {
+     "headers": [
+      "What you see",
+      "What it means",
+      "What to do"
+     ],
+     "rows": [
+      [
+       "A shortcut does nothing",
+       "The cursor is in a text box.",
+       "Click on an empty part of the page, then press the keys again."
+      ],
+      [
+       "The app does not show a project",
+       "Notifications only show for projects you take part in or watch.",
+       "In the app, open the project from your profile or by searching, and tap **Watch**."
+      ],
+      [
+       "**Customize your pins** is missing",
+       "You are on someone else's profile.",
+       "Click your picture, then **Your profile**."
+      ]
+     ]
+    }
+   }
+  ]
+ }
+}

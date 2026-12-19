@@ -1,0 +1,145 @@
+{
+ "order": 220,
+ "chapter": {
+  "title": "Your routine working with Claude",
+  "subtitle": "What Claude does, what you do, and the four checks before you merge",
+  "acronyms": [
+   "PR"
+  ],
+  "blocks": [
+   {
+    "callout": {
+     "kind": "note",
+     "label": "In a nutshell",
+     "text": "Claude does the typing: branch, changes, tests, pull request and the written record. You decide: read the summary, look for green checks, merge (or tell Claude to), then make sure every computer has the update."
+    }
+   },
+   {
+    "h1": "Who does what"
+   },
+   {
+    "table": {
+     "headers": [
+      "Step",
+      "Claude",
+      "You"
+     ],
+     "rows": [
+      [
+       "1. Ask",
+       "—",
+       "Say what you want in plain words, one piece of work at a time."
+      ],
+      [
+       "2. Build",
+       "Makes a branch, changes the files, runs the tests.",
+       "Nothing — or answer a question if Claude asks one."
+      ],
+      [
+       "3. Pull request",
+       "Opens a draft **pull request (PR)** with a plain-English summary, what was tested and what was **not** covered. Updates the change log.",
+       "—"
+      ],
+      [
+       "4. Checks",
+       "Waits for the checks; fixes anything red.",
+       "—"
+      ],
+      [
+       "5. Review",
+       "Tells you it is ready.",
+       "Read the summary. Look for green checks. Ask questions if anything is unclear."
+      ],
+      [
+       "6. Merge",
+       "Merges only when you say so.",
+       "Click **Merge pull request**, or say \"merge it\"."
+      ],
+      [
+       "7. Update",
+       "Pulls main on the computer it is working on.",
+       "Pull main on your other computers (next chapter)."
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "The four checks before you merge"
+   },
+   {
+    "steps": [
+     "**The summary makes sense to you.** It should say what changed and why, in words you understand. If it does not, ask Claude to explain it again more simply.",
+     "**The checks are green.** Near the bottom of the pull request you should see a green check mark and \"All checks have passed\". A yellow dot means wait; a red ✗ means do not merge yet.",
+     "**\"Not covered\" is honest.** Every KE4CON pull request says what was not tested. Make sure nothing in it worries you (for example, \"not tried on the real radio\").",
+     "**It is only one topic.** One pull request, one piece of work. If it mixes things, ask Claude to split it."
+    ]
+   },
+   {
+    "h1": "Merging it yourself"
+   },
+   {
+    "steps": [
+     "Open the pull request. If its badge says **Draft**, scroll to the bottom and click **Ready for review**. The badge turns green and says **Open**.",
+     "Scroll to the bottom box. Check that it shows a green check mark and \"All checks have passed\".",
+     "Click the green **Merge pull request** button. A box opens for the merge message; leave it as it is.",
+     "Click **Confirm merge**. The badge turns purple and says **Merged**. A moment later you will see that the branch was deleted."
+    ]
+   },
+   {
+    "image": {
+     "path": "../internal/screenshots/pr-open-merge-box.png",
+     "caption": "Where to click: the checks line, then Merge pull request. (Picture to be taken by the owner, signed in.)"
+    }
+   },
+   {
+    "callout": {
+     "kind": "note",
+     "label": "Say to Claude",
+     "text": "\"The checks are green and I've read the summary — please merge it, then pull main.\""
+    }
+   },
+   {
+    "h1": "Afterwards: update every computer"
+   },
+   {
+    "p": "Each computer keeps its own copy of the project. After a merge, the copy on each computer is one step behind until it **pulls** main. Do this in GitHub Desktop (next chapter), or tell Claude in a session on that computer: \"Pull the latest main.\""
+   },
+   {
+    "callout": {
+     "kind": "tip",
+     "label": "Tip",
+     "text": "Only one open pull request per repository at a time. They all touch the change log, so two at once trip over each other. Merge one before starting the next."
+    }
+   },
+   {
+    "h1": "Troubleshooting"
+   },
+   {
+    "table": {
+     "headers": [
+      "What you see",
+      "What it means",
+      "What to do"
+     ],
+     "rows": [
+      [
+       "The **Merge pull request** button is gray",
+       "The checks are not finished, have failed, or the pull request is still a draft.",
+       "Wait for green; click **Ready for review** if it is a draft; if a check is red, ask Claude to fix it."
+      ],
+      [
+       "You merged by mistake",
+       "The change is in main, but nothing is lost.",
+       "Tell Claude: \"I merged pull request number … by mistake — please undo it with a new pull request.\" GitHub also shows a **Revert** button on a merged pull request."
+      ],
+      [
+       "Claude says it cannot merge",
+       "Claude merges only with your say-so, and some repositories need the checks to pass first.",
+       "Check the four points above, then say \"merge it\"."
+      ]
+     ]
+    }
+   }
+  ]
+ }
+}

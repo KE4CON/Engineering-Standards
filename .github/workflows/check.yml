@@ -13,3 +13,11 @@ jobs:
           python-version: "3.12"
       - name: Versions, principle summaries, links, neutrality
         run: python scripts/check_standard.py
+      - name: GitHub Guide is current (drift guard) and defines its acronyms
+        run: python scripts/build_github_guide.py --check
+      - name: Web page templates are unchanged copies
+        run: |
+          cmp templates/build_reader.py docs/build_reader.py
+          cmp templates/pages.yml .github/workflows/pages.yml
+      - name: Web page builds
+        run: python docs/build_reader.py --out /tmp/reader

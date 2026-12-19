@@ -1,0 +1,130 @@
+{
+ "order": 310,
+ "chapter": {
+  "title": "Keeping private things private",
+  "subtitle": "Public or private, what never goes in, and what to do if something slips in",
+  "acronyms": [
+   "PR"
+  ],
+  "blocks": [
+   {
+    "callout": {
+     "kind": "note",
+     "label": "In a nutshell",
+     "text": "Anything in a public repository can be read, copied and kept by anyone, forever. Passwords, keys, your home address and anything else private never go in any repository, public or private. If something slips in, change the password or key first, then ask Claude to clean up."
+    }
+   },
+   {
+    "h1": "Public or private — how to choose"
+   },
+   {
+    "table": {
+     "headers": [
+      "",
+      "Public",
+      "Private"
+     ],
+     "rows": [
+      [
+       "Who can read it",
+       "Anyone on the internet.",
+       "Only you and the people you invite."
+      ],
+      [
+       "Who can change it",
+       "Only you (and people you invite).",
+       "Only you (and people you invite)."
+      ],
+      [
+       "Checks (GitHub Actions)",
+       "Free.",
+       "Use a monthly allowance; then cost money or stop (see \"Money and minutes\")."
+      ],
+      [
+       "Web manuals (GitHub Pages)",
+       "Free.",
+       "Needs a paid plan."
+      ],
+      [
+       "Good for",
+       "Programs and manuals you are happy to share.",
+       "Work that is not ready, or that holds other people's material you may not share."
+      ]
+     ]
+    }
+   },
+   {
+    "p": "**Making a repository public is easy to do and hard to undo**: once people or search engines have copied it, making it private again does not call those copies back. Before you switch, ask Claude to check the whole history for anything private."
+   },
+   {
+    "callout": {
+     "kind": "note",
+     "label": "Say to Claude",
+     "text": "\"Before I make this repository public, check every file and the whole history for passwords, keys, personal details or anything we may not share, and tell me what you find.\""
+    }
+   },
+   {
+    "p": "To switch: open the repository, click **Settings**, scroll to the bottom (**Danger Zone**), click **Change visibility**, and follow the prompts."
+   },
+   {
+    "h1": "What never goes in — public or private"
+   },
+   {
+    "bullets": [
+     "Passwords, and the codes from your two-factor app or recovery sheet.",
+     "Keys and tokens: signing certificates, server tokens, the long secret strings a service gives you.",
+     "Your home address, phone number, personal email, and anyone else's personal details.",
+     "Account names, endpoints or profile names for signing services (they live only on your own computers).",
+     "Other people's copyrighted material: manufacturer photos, manuals, data you were not given the right to share."
+    ]
+   },
+   {
+    "callout": {
+     "kind": "important",
+     "label": "Important",
+     "text": "Private repositories are not a safe for secrets. Keep secrets in GitHub's **Secrets** settings (Claude sets these up) or on your own computers only."
+    }
+   },
+   {
+    "h1": "If something private slips in"
+   },
+   {
+    "steps": [
+     "**Make it useless first.** Change the password, or cancel the key or token and make a new one, at the service it belongs to. This is the step that actually protects you; deleting the file later does not, because the history keeps a copy.",
+     "Tell Claude exactly what slipped in and where: \"I put my … in the repository. I've already changed it. Please remove it and tell me whether the history needs cleaning.\"",
+     "Claude removes it with a **pull request (PR)**, and tells you whether the old history needs a deeper clean. A history clean rewrites the project's record, so Claude will ask you first.",
+     "Write it in the findings ledger, so the same slip is caught next time."
+    ]
+   },
+   {
+    "h1": "Troubleshooting"
+   },
+   {
+    "table": {
+     "headers": [
+      "What you see",
+      "What it means",
+      "What to do"
+     ],
+     "rows": [
+      [
+       "GitHub sends an email about a \"secret\" it found",
+       "GitHub scans for keys and tokens it recognizes.",
+       "Treat it as real: change or cancel that key first, then ask Claude to remove it."
+      ],
+      [
+       "You are not sure whether something is private",
+       "When in doubt, it is.",
+       "Leave it out and ask Claude where it should live instead."
+      ],
+      [
+       "You made a repository public by mistake",
+       "It has been visible since the switch.",
+       "Switch it back to private right away, then assume anything secret in it is known: change it."
+      ]
+     ]
+    }
+   }
+  ]
+ }
+}

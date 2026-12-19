@@ -1,6 +1,6 @@
 # How to Add Something to the KE4CON Engineering Standard
 
-*A printable, step-by-step guide · for KE4CON Engineering Standard 1.5.0 · Jim Rospopo, KE4CON*
+*A printable, step-by-step guide · for KE4CON Engineering Standard 1.5.1 · Jim Rospopo, KE4CON*
 
 > **In a nutshell.** Something new — a test procedure, an audit method, a rule, a kind of record — always
 > goes through the same five steps: **(1) use it in the project first, (2) write down what it caught,

@@ -1,0 +1,129 @@
+{
+ "order": 320,
+ "chapter": {
+  "title": "Money and minutes",
+  "subtitle": "What GitHub Actions minutes are, why public is free, and a hard-stop safety net",
+  "acronyms": [
+   "PR"
+  ],
+  "blocks": [
+   {
+    "callout": {
+     "kind": "note",
+     "label": "In a nutshell",
+     "text": "The checks run on computers GitHub rents to you by the minute. In **public** repositories they are free. In **private** repositories they come out of a monthly allowance, and Mac computers use it up about ten times faster than Linux ones. Set a small **budget** that **stops** usage when it is reached, so you can never get a surprise bill."
+    }
+   },
+   {
+    "h1": "What \"Actions minutes\" are"
+   },
+   {
+    "p": "Every time a check runs, GitHub starts a computer for it, runs the tests, and switches it off. You are charged for the minutes that computer runs. That service is called **GitHub Actions**, and the time is **Actions minutes**."
+   },
+   {
+    "bullets": [
+     "**Public repositories:** the standard computers are **free**, with no limit you need to watch.",
+     "**Private repositories:** your plan includes a monthly allowance. When it runs out, either you pay for more, or — if you set a budget that stops usage — the checks stop until next month.",
+     "**Not all minutes are equal.** A minute on a Mac costs about **ten times** a minute on Linux; a minute on Windows costs nearly **twice** a Linux minute (worked out from GitHub's published per-minute prices). A check that runs on Mac, Windows and Linux uses the allowance much faster than one that runs on Linux only."
+    ]
+   },
+   {
+    "h1": "What happened, and the lesson (December 2026)"
+   },
+   {
+    "p": "A private repository ran its checks on Mac and Windows as well as Linux, and ran them **twice for every change**: once on the **pull request (PR)**, and again when it was merged into main. The monthly allowance ran out, checks stopped starting, and work was blocked. Making that repository **public** made its checks free, and they started again."
+   },
+   {
+    "bullets": [
+     "If nothing in a repository is private (chapter \"Keeping private things private\"), making it public is the simplest fix.",
+     "If it must stay private, ask Claude to run the expensive Mac and Windows checks once per change (on the pull request) instead of twice, and to keep Linux for the rest.",
+     "Set a budget with a hard stop (below), so running out is a pause, not a bill."
+    ]
+   },
+   {
+    "callout": {
+     "kind": "note",
+     "label": "Say to Claude",
+     "text": "\"Look at this repository's checks and tell me how many minutes each change uses on Mac, Windows and Linux, and how to cut it without losing anything important.\""
+    }
+   },
+   {
+    "h1": "See how much you have used"
+   },
+   {
+    "steps": [
+     "Open **github.com/settings/billing** (or click your picture at the top right, then **Settings**, then the billing entry in the left list). You will see your billing overview.",
+     "Look at the tab or card for **Actions**. It shows how much of this month's allowance has been used.",
+     "Click **View details** for a day-by-day breakdown, by repository."
+    ]
+   },
+   {
+    "callout": {
+     "kind": "important",
+     "label": "Important",
+     "text": "These pages show money. Never take a picture of them for a public repository or share them in a chat."
+    }
+   },
+   {
+    "h1": "Set a hard-stop budget (the safety net)"
+   },
+   {
+    "p": "A **budget** is a spending limit you choose. With **Stop usage when budget limit is reached** ticked, GitHub stops the checks instead of charging more. Without that tick, it only sends an email and keeps charging."
+   },
+   {
+    "steps": [
+     "Open **github.com/settings/billing**.",
+     "Click **Budgets and alerts**.",
+     "Click **New budget**.",
+     "Under **Budget Type**, choose **Product-level budget**, and choose **Actions** as the product.",
+     "Under **Budget**, type a small amount you are comfortable with. Zero is allowed if you never want to pay.",
+     "Tick **Stop usage when budget limit is reached**. This is the important box.",
+     "Leave the alerts ticked so you get an email at 75%, 90% and 100%.",
+     "Click **Create budget**. You will see it in the list."
+    ]
+   },
+   {
+    "image": {
+     "path": "../internal/screenshots/budgets.png",
+     "caption": "Budgets and alerts, with New budget. (Picture to be taken by the owner, with no amounts showing.)"
+    }
+   },
+   {
+    "callout": {
+     "kind": "tip",
+     "label": "Tip",
+     "text": "A budget protects you from a surprise bill; it does not make the checks run. When it is reached, private repositories' checks wait until the next month starts. Public repositories are not affected."
+    }
+   },
+   {
+    "h1": "Troubleshooting"
+   },
+   {
+    "table": {
+     "headers": [
+      "What you see",
+      "What it means",
+      "What to do"
+     ],
+     "rows": [
+      [
+       "A check says the job was not started and mentions a spending limit or payments",
+       "The private allowance or your budget is used up.",
+       "Wait for next month, raise the budget, or — if nothing in it is private — make the repository public. Ask Claude to cut the minutes each change uses."
+      ],
+      [
+       "Checks are \"queued\" for a long time",
+       "GitHub's computers are busy, or Mac computers are scarce.",
+       "Wait ten minutes. If nothing starts, open the Actions page and look for a message on the run."
+      ],
+      [
+       "You do not see **Budgets and alerts**",
+       "GitHub moves billing pages from time to time.",
+       "Open github.com/settings/billing and look for the word **Budgets** in the left list or along the top."
+      ]
+     ]
+    }
+   }
+  ]
+ }
+}

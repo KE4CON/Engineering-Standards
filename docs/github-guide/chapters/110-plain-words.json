@@ -1,0 +1,124 @@
+{
+ "order": 110,
+ "chapter": {
+  "title": "GitHub in plain words",
+  "subtitle": "Seven words you will see every day, each with an everyday comparison",
+  "acronyms": [
+   "PR"
+  ],
+  "blocks": [
+   {
+    "callout": {
+     "kind": "note",
+     "label": "In a nutshell",
+     "text": "GitHub is a website that keeps every version of a project safe, shows who changed what and why, and runs automatic checks before a change is accepted. You only need seven words to use it: repository, commit, branch, main, pull request, checks and merge."
+    }
+   },
+   {
+    "p": "GitHub pages look busy because they are built for programmers. Almost everything on them can be ignored. This guide shows you the few spots that matter on each page and tells you, every time, what you will see."
+   },
+   {
+    "h1": "The seven words"
+   },
+   {
+    "table": {
+     "headers": [
+      "Word",
+      "What it is",
+      "Everyday comparison"
+     ],
+     "rows": [
+      [
+       "**Repository** (\"repo\")",
+       "One project's folder on GitHub: every file, plus the full history of every change.",
+       "A filing cabinet for one project, with a copy of every old version in the back drawer."
+      ],
+      [
+       "**Commit**",
+       "One saved change, with a short note saying what changed and why.",
+       "A dated entry in a logbook."
+      ],
+      [
+       "**Branch**",
+       "A separate working copy where a change is made without touching the real thing.",
+       "A photocopy of a form you fill in first, so the original stays clean."
+      ],
+      [
+       "**main**",
+       "The branch that holds the real, approved version. Everything ends up here.",
+       "The original form in the file."
+      ],
+      [
+       "**Pull request (PR)**",
+       "A request to bring a branch's changes into main. It shows the changes, the checks and the discussion on one page.",
+       "Handing the filled-in photocopy to the supervisor and asking \"OK to copy this onto the original?\""
+      ],
+      [
+       "**Checks**",
+       "Automatic tests GitHub runs on every pull request. A green check mark means they passed; a red ✗ means something failed.",
+       "A spell-checker and a calculator that look over the form before the supervisor sees it."
+      ],
+      [
+       "**Merge**",
+       "Accepting a pull request: its changes are copied into main.",
+       "The supervisor signs it, and the changes go onto the original."
+      ]
+     ]
+    }
+   },
+   {
+    "p": "A **pull request (PR)** is where you spend most of your time. Claude makes the branch, the commits and the pull request; you read the summary, look for the green check marks, and merge."
+   },
+   {
+    "h1": "How the words fit together"
+   },
+   {
+    "steps": [
+     "Claude makes a **branch** off **main** for one piece of work.",
+     "Claude saves the work on that branch as one or more **commits**.",
+     "Claude opens a **pull request** (PR) asking to bring the branch into main.",
+     "GitHub runs the **checks** on the pull request. You see a yellow dot while they run, then a green check mark or a red ✗.",
+     "You (or Claude, when you tell it to) **merge** the pull request. The branch is deleted automatically.",
+     "Every computer that has a copy of the project **pulls** the new main, so all copies match."
+    ]
+   },
+   {
+    "callout": {
+     "kind": "tip",
+     "label": "Tip",
+     "text": "If you remember only one thing: **nothing reaches main without a pull request, and you decide when it is merged.**"
+    }
+   },
+   {
+    "h1": "Words you can ignore for now"
+   },
+   {
+    "p": "Fork, star, issue, release, tag, rebase, squash, cherry-pick. You will see them on the pages, but none is needed for the everyday routine. The Glossary at the end explains them if you are curious."
+   },
+   {
+    "h1": "Troubleshooting"
+   },
+   {
+    "table": {
+     "headers": [
+      "What you see",
+      "What it means",
+      "What to do"
+     ],
+     "rows": [
+      [
+       "A word on a page that is not in this chapter",
+       "Most of GitHub is for programmers.",
+       "Look it up in the Glossary chapter. If it is not there, you can ignore it."
+      ],
+      [
+       "You are not sure whether a change is \"in\" yet",
+       "It is in only when its pull request says **Merged**.",
+       "Open the pull request and look at the colored badge under its title (next chapter)."
+      ]
+     ]
+    }
+   }
+  ]
+ }
+}

@@ -1,0 +1,217 @@
+{
+ "order": 430,
+ "chapter": {
+  "title": "Glossary and cheat sheet",
+  "subtitle": "Every GitHub word in this guide, and one page to print and keep by the computer",
+  "acronyms": [
+   "PR",
+   "2FA"
+  ],
+  "blocks": [
+   {
+    "callout": {
+     "kind": "note",
+     "label": "In a nutshell",
+     "text": "The glossary explains every GitHub word in this guide, in plain words. The cheat sheet at the end is one page you can print and keep by the computer."
+    }
+   },
+   {
+    "h1": "Glossary"
+   },
+   {
+    "table": {
+     "headers": [
+      "Word",
+      "Meaning"
+     ],
+     "rows": [
+      [
+       "Actions",
+       "GitHub's service that runs the automatic checks. Also the tab where you see them."
+      ],
+      [
+       "Branch",
+       "A separate working copy of the project, where a change is made before it goes into main."
+      ],
+      [
+       "Budget",
+       "A spending limit you set for Actions. With \"Stop usage\" ticked, it is a hard stop."
+      ],
+      [
+       "Checks",
+       "Automatic tests run on every pull request. Green ✓ passed, red ✗ failed, yellow dot running."
+      ],
+      [
+       "Clone",
+       "Copy a repository from GitHub onto your computer for the first time."
+      ],
+      [
+       "Commit",
+       "One saved change, with a note saying what and why."
+      ],
+      [
+       "Conflict",
+       "Two changes to the same lines; Claude resolves it."
+      ],
+      [
+       "Draft",
+       "A pull request that is not ready yet. Click **Ready for review** when it is."
+      ],
+      [
+       "Fetch",
+       "Ask GitHub whether there is anything new. Changes nothing on your computer."
+      ],
+      [
+       "Fork",
+       "Your own copy of someone else's repository. Not needed for your own projects."
+      ],
+      [
+       "Issue",
+       "A to-do or bug report on GitHub. Optional."
+      ],
+      [
+       "main",
+       "The branch holding the real, approved version."
+      ],
+      [
+       "Merge",
+       "Accept a pull request: its changes go into main."
+      ],
+      [
+       "Notifications",
+       "GitHub's messages to you, in the inbox (bell) and, if you choose, by email."
+      ],
+      [
+       "Pages (GitHub Pages)",
+       "GitHub's free web hosting for public repositories; this guide's web page uses it."
+      ],
+      [
+       "Pull",
+       "Bring GitHub's new changes down to your computer."
+      ],
+      [
+       "**Pull request (PR)**",
+       "A request to bring a branch's changes into main, with the summary, checks and discussion."
+      ],
+      [
+       "Push",
+       "Send your computer's changes up to GitHub."
+      ],
+      [
+       "Rebase, squash",
+       "Other ways of merging that rewrite the record. KE4CON repositories do not use them."
+      ],
+      [
+       "Release, tag",
+       "A named, numbered version of a program for people to download."
+      ],
+      [
+       "Repository (repo)",
+       "One project's folder on GitHub, with its full history."
+      ],
+      [
+       "Revert",
+       "Undo a merged pull request with a new pull request. Nothing is lost."
+      ],
+      [
+       "Ruleset, branch protection",
+       "Rules on main, such as \"checks must pass before merging\"."
+      ],
+      [
+       "Secret",
+       "A password or key stored in GitHub's settings for the checks to use. Never in a file."
+      ],
+      [
+       "Star",
+       "A bookmark on someone's repository. Not needed."
+      ],
+      [
+       "**Two-factor authentication (2FA)**",
+       "Signing in with your password plus a second proof, such as a code from your phone."
+      ],
+      [
+       "Watch",
+       "Choose which notifications you get from one repository."
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "Cheat sheet — print this page"
+   },
+   {
+    "h2": "Every change"
+   },
+   {
+    "steps": [
+     "Tell Claude what you want, one topic at a time.",
+     "Wait for Claude to say the pull request is ready.",
+     "Read the summary and the \"Not covered\" list.",
+     "Look for the green check mark: \"All checks have passed\".",
+     "Merge (**Ready for review** → **Merge pull request** → **Confirm merge**), or say \"merge it\".",
+     "On every computer: GitHub Desktop → **Current Branch: main** → **Fetch origin** → **Pull origin**."
+    ]
+   },
+   {
+    "h2": "Colors"
+   },
+   {
+    "table": {
+     "headers": [
+      "You see",
+      "It means"
+     ],
+     "rows": [
+      [
+       "Green ✓",
+       "Checks passed."
+      ],
+      [
+       "Yellow dot",
+       "Checks still running. Wait."
+      ],
+      [
+       "Red ✗",
+       "A check failed. Do not merge. Ask Claude."
+      ],
+      [
+       "Gray **Draft**",
+       "Claude is still working."
+      ],
+      [
+       "Green **Open**",
+       "Waiting for you."
+      ],
+      [
+       "Purple **Merged**",
+       "Done."
+      ]
+     ]
+    }
+   },
+   {
+    "h2": "Never"
+   },
+   {
+    "bullets": [
+     "Never put passwords, keys, recovery codes or personal details in any repository.",
+     "Never click **force**, **discard** or **reset** without asking Claude.",
+     "Never merge with a red ✗.",
+     "Never make a repository public without asking Claude to check it first."
+    ]
+   },
+   {
+    "h2": "Words to say to Claude"
+   },
+   {
+    "bullets": [
+     "\"Explain this pull request to me in plain words.\"",
+     "\"The checks failed — find out why and fix it; don't skip the test.\"",
+     "\"Bring this pull request up to date with main.\"",
+     "\"I can't find my work — look everywhere and don't change anything until you tell me.\"",
+     "\"How many Actions minutes does each change use, and how can we cut it?\""
+    ]
+   }
+  ]
+ }
+}
