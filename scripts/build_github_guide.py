@@ -11,8 +11,9 @@ The chapter JSON is the source (DOCUMENTATION.md, "House doc pipeline"). The sam
 never say different things. Never edit guides/GitHub_Guide.md by hand: edit the JSON and run this script.
 
 Acronyms (DOCUMENTATION.md, "Audience & voice"): each chapter defines every acronym it uses, in bold, the
-first time it appears — written **expansion (ACR)** — and that first definition is highlighted in the .md
-and PDF. --check fails when a chapter uses an acronym before (or without) defining it.
+first time it appears, highlighted — written ==**expansion (ACR)**== in the JSON. The web page
+(docs/build_reader.py) and the .md/PDF both show ==…== as a yellow highlight. --check fails when a
+chapter uses an acronym before (or without) that highlighted definition, or highlights it twice.
 Pure Python standard library.
 """
 import glob
@@ -68,20 +69,16 @@ def check_acronyms(name, ch):
         first = re.search(rf"(?<![\w-]){re.escape(acr)}(?![\w-])", text)
         if not first:
             continue
-        definition = re.search(rf"\*\*[^*]+? \({re.escape(acr)}\)\*\*", text)
-        if not definition or not (definition.start() <= first.start() < definition.end()):
-            problems.append(f"{name}: '{acr}' is used before it is defined as **expansion ({acr})** in this chapter")
+        defs = list(re.finditer(rf"==\*\*[^*]+? \({re.escape(acr)}\)\*\*==", text))
+        if not defs or not (defs[0].start() <= first.start() < defs[0].end()):
+            problems.append(f"{name}: '{acr}' is used before it is defined as ==**expansion ({acr})**== in this chapter")
+        elif len(defs) > 1:
+            problems.append(f"{name}: '{acr}' is highlighted more than once (only the first definition is)")
 
 
-def highlight_first(text, defined):
-    """Wrap the chapter's FIRST bold definition of each acronym in <mark class="acro">."""
-    def repl(m):
-        acr = m.group(2)
-        if acr in ACRONYMS and acr not in defined:
-            defined.add(acr)
-            return f'<mark class="acro">**{m.group(1)} ({acr})**</mark>'
-        return m.group(0)
-    return re.sub(r"\*\*([^*]+?) \(([A-Z0-9]+)\)\*\*", repl, text)
+def highlight(text):
+    """==text== (the chapter JSON's highlight) -> <mark class="acro">text</mark>, as docs/build_reader.py does."""
+    return re.sub(r"==(?!\s)(.+?)(?<!\s)==", r'<mark class="acro">\1</mark>', text)
 
 
 def render(chapters, version):
@@ -100,12 +97,11 @@ def render(chapters, version):
         md.append(f"{n}. {ch['title']}")
     md.append("")
     for n, (order, name, ch) in enumerate(chapters, 1):
-        defined = set()
         md += ['<div style="page-break-before: always"></div>', "", f"## {n}. {ch['title']}", ""]
         if ch.get("subtitle"):
             md += [f"*{ch['subtitle']}*", ""]
         for b in ch.get("blocks", []):
-            hl = lambda t: highlight_first(t, defined)
+            hl = highlight
             if "h1" in b:
                 md += [f"### {b['h1']}", ""]
             elif "h2" in b:

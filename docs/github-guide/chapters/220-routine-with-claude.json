@@ -37,7 +37,7 @@
       ],
       [
        "3. Pull request",
-       "Opens a draft **pull request (PR)** with a plain-English summary, what was tested and what was **not** covered. Updates the change log.",
+       "Opens a draft ==**pull request (PR)**== with a plain-English summary, what was tested and what was **not** covered. Updates the change log.",
        "—"
       ],
       [

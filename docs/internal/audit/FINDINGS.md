@@ -20,10 +20,12 @@ Status: ☑ fixed (name the check or test) · ◐ partial · ☐ open · ⏸ won
 
 ## Candidates for the standard
 
-- ☐ **The web reader template cannot show acronym highlights.** `templates/build_reader.py` escapes HTML,
+- ☑ 1.5.3 — **The web reader template could not show acronym highlights.** `templates/build_reader.py` escapes HTML,
   so a highlighted first definition (DOCUMENTATION.md, "Audience & voice") shows only as bold on the web.
   Evidence: GitHub Guide, 2026-12-19. General because every project's reader has the same gap. Proposed:
-  give the chapter JSON a highlight markup that both the reader and the Word build understand.
+  give the chapter JSON a highlight markup that both the reader and the Word build understand. Fixed in
+  PR #18: `==…==`. Test: `build_github_guide.py --check` (fails on a missing or doubled highlight — tried);
+  the web page shows 9 highlights in the GitHub Guide (checked in a browser).
 - ☑ 1.5.2 — **`scripts/build_guides.py` used older navy and gold** (`#1F3864`, `#C9A227`), not Look B (`#1F3A5F`,
   `#D9A521`), for the printable guides here. Evidence: read the file, 2026-12-19. Fixed in PR #17. Test:
   `check_standard.py` `check_guide_colors` (fails when NAVY is set back to the old value — tried).

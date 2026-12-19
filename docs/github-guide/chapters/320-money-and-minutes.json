@@ -31,7 +31,7 @@
     "h1": "What happened, and the lesson (December 2026)"
    },
    {
-    "p": "A private repository ran its checks on Mac and Windows as well as Linux, and ran them **twice for every change**: once on the **pull request (PR)**, and again when it was merged into main. The monthly allowance ran out, checks stopped starting, and work was blocked. Making that repository **public** made its checks free, and they started again."
+    "p": "A private repository ran its checks on Mac and Windows as well as Linux, and ran them **twice for every change**: once on the ==**pull request (PR)**==, and again when it was merged into main. The monthly allowance ran out, checks stopped starting, and work was blocked. Making that repository **public** made its checks free, and they started again."
    },
    {
     "bullets": [

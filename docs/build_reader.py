@@ -99,7 +99,8 @@ PDFS = {}   # tag -> source path of that guide's PDF (copied to <out>/pdf/ by ma
 
 def _inline(text):
     """Escape HTML, then apply the inline markdown the chapters use: `code`, **bold**,
-    *italic*, __italic__, and [text](url). Order matters: code spans first so markup inside
+    *italic*, __italic__, ==highlight== (an acronym's first definition, DOCUMENTATION.md) and
+    [text](url). Order matters: code spans first so markup inside
     them is left literal."""
     s = html.escape(str(text), quote=False)
     # code spans -> placeholder so we don't format inside them
@@ -112,6 +113,7 @@ def _inline(text):
     s = re.sub(r"`([^`]+)`", _stash, s)
     s = re.sub(r"\[([^\]]+)\]\((https?://[^)\s]+)\)",
                r'<a href="\2" target="_blank" rel="noopener">\1</a>', s)
+    s = re.sub(r"==(?!\s)(.+?)(?<!\s)==", r'<mark class="acro">\1</mark>', s)
     s = re.sub(r"\*\*(.+?)\*\*", r"<strong>\1</strong>", s)
     s = re.sub(r"__(.+?)__", r"<em>\1</em>", s)
     s = re.sub(r"(?<!\*)\*(?!\s)(.+?)(?<!\s)\*(?!\*)", r"<em>\1</em>", s)
@@ -121,7 +123,8 @@ def _inline(text):
 
 def _plain(text):
     """Strip markdown to bare words for the search index."""
-    s = re.sub(r"[`*_]+", "", str(text))
+    s = re.sub(r"==(?!\s)(.+?)(?<!\s)==", r"\1", str(text))
+    s = re.sub(r"[`*_]+", "", s)
     s = re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", s)
     return s
 
@@ -401,6 +404,7 @@ th{background:rgba(217,165,33,.16)}
 .callout{background:var(--callout);border-left:4px solid var(--calloutline);border-radius:0 8px 8px 0;
          padding:10px 14px;margin:.8em 0}
 .callout-label{font-weight:700;color:var(--accent)}
+mark.acro{background:#FFE680;color:#222B38;padding:0 2px;border-radius:2px}
 /* Look B callouts — the same fill / border / label colors as the Word guides (style.py). */
 .callout-note{background:#E7F0FA;border-left-color:#2E6DA4}.callout-note .callout-label{color:#1F3A5F}
 .callout-tip{background:#E8F5E9;border-left-color:#43A047}.callout-tip .callout-label{color:#2E7D32}
