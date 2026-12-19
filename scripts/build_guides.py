@@ -22,21 +22,26 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 REPO = os.path.abspath(os.path.join(HERE, ".."))
 GUIDES = os.path.join(REPO, "guides")
 
-NAVY = "#1F3864"
-GOLD = "#C9A227"
-MUTED = "#555555"
+# House style "Look B" (DOCUMENTATION.md, "House visual style"); scripts/check_standard.py checks these
+# against that table, so the printable guides cannot drift from the house colors again.
+NAVY = "#1F3A5F"
+GOLD = "#D9A521"
+BLUE = "#2E6DA4"
+INK = "#222B38"
+MUTED = "#64748B"
 
 CSS = f"""
 @page {{ size: Letter; margin: 0.7in 0.75in 0.8in 0.75in; }}
-body {{ font-family: 'DejaVu Sans', 'Segoe UI', Arial, sans-serif; font-size: 10.5pt; line-height: 1.45;
-        color: #111; }}
+body {{ font-family: 'Segoe UI', 'DejaVu Sans', Arial, sans-serif; font-size: 10.5pt; line-height: 1.45;
+        color: {INK}; }}
+h1, h2, h3 {{ font-family: 'Segoe UI Semibold', 'Segoe UI', 'DejaVu Sans', Arial, sans-serif; font-weight: 600; }}
 h1 {{ color: {NAVY}; font-size: 22pt; border-bottom: 3px solid {GOLD}; padding-bottom: 6px; margin: 0 0 4px; }}
 h2 {{ color: {NAVY}; font-size: 14.5pt; border-bottom: 1.5px solid {GOLD}; padding-bottom: 3px;
       margin: 20px 0 8px; page-break-after: avoid; }}
-h3 {{ color: {NAVY}; font-size: 12pt; margin: 14px 0 6px; page-break-after: avoid; }}
+h3 {{ color: {BLUE}; font-size: 12pt; margin: 14px 0 6px; page-break-after: avoid; }}
 h1 + p em {{ color: {MUTED}; }}
 p, li {{ orphans: 3; widows: 3; }}
-blockquote {{ margin: 10px 0; padding: 8px 12px; background: #F3F6FB; border-left: 4px solid {NAVY};
+blockquote {{ margin: 10px 0; padding: 8px 12px; background: #E7F0FA; border-left: 4px solid {BLUE};
               page-break-inside: avoid; }}
 blockquote p {{ margin: 4px 0; }}
 table {{ border-collapse: collapse; width: 100%; margin: 8px 0 12px; font-size: 9.5pt;
@@ -44,7 +49,7 @@ table {{ border-collapse: collapse; width: 100%; margin: 8px 0 12px; font-size: 
 th {{ background: {NAVY}; color: #fff; text-align: left; padding: 5px 7px; }}
 td {{ border: 1px solid #C8CFDB; padding: 5px 7px; vertical-align: top; }}
 tr:nth-child(even) td {{ background: #F7F8FB; }}
-code {{ font-family: 'DejaVu Sans Mono', Consolas, monospace; font-size: 9pt; background: #EEF1F6;
+code {{ font-family: Consolas, 'DejaVu Sans Mono', monospace; font-size: 9.5pt; background: #EEF1F6;
         padding: 0 3px; border-radius: 2px; }}
 hr {{ border: 0; border-top: 1px solid #D5DAE3; margin: 16px 0; }}
 a {{ color: {NAVY}; }}

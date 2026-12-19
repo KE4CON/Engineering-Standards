@@ -1,6 +1,6 @@
 # Using GitHub — a Plain-English Guide
 
-*A printable, step-by-step guide · for KE4CON Engineering Standard 1.5.1 · Jim Rospopo, KE4CON*
+*A printable, step-by-step guide · for KE4CON Engineering Standard 1.5.2 · Jim Rospopo, KE4CON*
 
 <!-- GENERATED from docs/github-guide/chapters/*.json by scripts/build_github_guide.py — do not edit by hand. -->
 

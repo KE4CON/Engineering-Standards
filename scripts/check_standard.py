@@ -11,6 +11,7 @@ Self-check for the KE4CON Engineering Standard repository (run in CI and before 
 4. sync_standard.py copies every document of the standard to projects.
 5. Rule documents name no project or device (CLAUDE.md, "General rules only"). Naming a project as the
    model or benchmark to copy is allowed only for the projects in BENCHMARKS.
+6. The printable-guide builder (scripts/build_guides.py) uses Look B's navy and gold.
 Exits 1 and lists every problem when anything fails.
 """
 import os
@@ -119,8 +120,23 @@ def check_sync_list():
             problems.append(f"scripts/sync_standard.py does not copy {name} to projects")
 
 
+def check_guide_colors():
+    """The printable-guide builder uses the Look B colors from DOCUMENTATION.md's table (regression: it
+    used older navy and gold until 1.5.2)."""
+    doc = read("DOCUMENTATION.md")
+    m = re.search(r"Navy / deep navy / gold \| `(#[0-9A-Fa-f]{6})` / `#[0-9A-Fa-f]{6}` / `(#[0-9A-Fa-f]{6})`", doc)
+    if not m:
+        problems.append("DOCUMENTATION.md: Look B table has no 'Navy / deep navy / gold' row")
+        return
+    src = read("scripts/build_guides.py")
+    for name, value in (("NAVY", m.group(1)), ("GOLD", m.group(2))):
+        if f'{name} = "{value}"' not in src:
+            problems.append(f"scripts/build_guides.py: {name} is not the Look B value {value}")
+
+
 def main():
     check_sync_list()
+    check_guide_colors()
     check_versions()
     check_principles()
     check_links()

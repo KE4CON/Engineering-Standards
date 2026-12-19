@@ -1,6 +1,6 @@
 # Emergency operations design doctrine
 
-*KE4CON Engineering Standard 1.5.1 · Claude Code and Codex*
+*KE4CON Engineering Standard 1.5.2 · Claude Code and Codex*
 
 ## P17 · Design for emergency operations under stress
 

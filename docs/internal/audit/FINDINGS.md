@@ -24,9 +24,9 @@ Status: ☑ fixed (name the check or test) · ◐ partial · ☐ open · ⏸ won
   so a highlighted first definition (DOCUMENTATION.md, "Audience & voice") shows only as bold on the web.
   Evidence: GitHub Guide, 2026-12-19. General because every project's reader has the same gap. Proposed:
   give the chapter JSON a highlight markup that both the reader and the Word build understand.
-- ☐ **`scripts/build_guides.py` uses older navy and gold** (`#1F3864`, `#C9A227`), not Look B (`#1F3A5F`,
-  `#D9A521`), for the printable guides here. Evidence: read the file, 2026-12-19. Fix in its own PR (it
-  changes every guide's PDF).
+- ☑ 1.5.2 — **`scripts/build_guides.py` used older navy and gold** (`#1F3864`, `#C9A227`), not Look B (`#1F3A5F`,
+  `#D9A521`), for the printable guides here. Evidence: read the file, 2026-12-19. Fixed in PR #17. Test:
+  `check_standard.py` `check_guide_colors` (fails when NAVY is set back to the old value — tried).
 - ☐ **Pictures of websites:** take them signed out, in an empty browser profile, with the time zone set to
   UTC, and draw the circles from the page's own elements (not fixed positions), so a retake still circles
   the right spot and fails loudly when the site changes. Evidence: `docs/screenshots/capture.py`,
