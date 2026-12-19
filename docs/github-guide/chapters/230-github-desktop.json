@@ -1,0 +1,113 @@
+{
+ "order": 230,
+ "chapter": {
+  "title": "GitHub Desktop",
+  "subtitle": "Fetch and pull, switching projects, and the two mistakes to avoid",
+  "acronyms": [
+   "PR"
+  ],
+  "blocks": [
+   {
+    "callout": {
+     "kind": "note",
+     "label": "In a nutshell",
+     "text": "GitHub Desktop keeps the copy of each project on your computer in step with GitHub. Your everyday job in it is one thing: pick the project, make sure the branch is **main**, click **Fetch origin**, and if it then says **Pull origin**, click that too."
+    }
+   },
+   {
+    "image": {
+     "path": "../internal/screenshots/desktop-main.png",
+     "caption": "GitHub Desktop's main window: Current Repository, Current Branch and Fetch origin. (Picture to be taken by the owner.)"
+    }
+   },
+   {
+    "h1": "The three buttons along the top"
+   },
+   {
+    "table": {
+     "headers": [
+      "Button",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "**Current Repository**",
+       "Which project you are looking at. Click it to switch to another project."
+      ],
+      [
+       "**Current Branch**",
+       "Which branch your computer's copy is on. For everyday use it should say **main**."
+      ],
+      [
+       "**Fetch origin** / **Pull origin** / **Push origin**",
+       "One button that changes its label. **Fetch origin** asks GitHub \"is there anything new?\". If there is, the button turns into **Pull origin** — click it to bring the changes down. **Push origin** sends your computer's changes up; Claude normally does this, so you rarely need it."
+      ]
+     ]
+    }
+   },
+   {
+    "h1": "Bring a project up to date (after every merge)"
+   },
+   {
+    "steps": [
+     "Open **GitHub Desktop**.",
+     "Click **Current Repository** at the top left and click the project's name. You will see that project's changes (usually \"No local changes\").",
+     "Look at **Current Branch**. If it does not say **main**, click it and click **main**.",
+     "Click **Fetch origin** at the top right. After a moment the button either says **Fetch origin** again (you were already up to date) or changes to **Pull origin** with a number (that many new changes are waiting).",
+     "If it says **Pull origin**, click it. When it goes back to **Fetch origin**, this computer is up to date."
+    ]
+   },
+   {
+    "callout": {
+     "kind": "tip",
+     "label": "Tip",
+     "text": "Do this on **every** computer that has the project, after every merge. It takes ten seconds and prevents most of the problems in the troubleshooting chapter."
+    }
+   },
+   {
+    "h1": "Mistakes to avoid"
+   },
+   {
+    "bullets": [
+     "**Editing files while on main.** Changes made directly on main skip the pull request and the checks. If GitHub Desktop shows changes you did not expect while on main, do not click **Commit** — ask Claude what they are.",
+     "**Leftover branches.** The **Current Branch** list can fill up with old branches from finished work. They do no harm on your computer, but do not work on one. Switch to **main**. Ask Claude to tidy them: \"Delete the local branches that are already merged.\"",
+     "**Two computers, same project, both changing.** Pull first, every time, before asking Claude to start new work on that computer."
+    ]
+   },
+   {
+    "h1": "Troubleshooting"
+   },
+   {
+    "table": {
+     "headers": [
+      "What you see",
+      "What it means",
+      "What to do"
+     ],
+     "rows": [
+      [
+       "**Pull origin** stays after you click it",
+       "Something on this computer is in the way.",
+       "Do not force anything. Tell Claude: \"GitHub Desktop won't pull this project — please look.\""
+      ],
+      [
+       "It says \"behind\" or shows a number on **Pull origin**",
+       "GitHub has newer changes than this computer.",
+       "Click **Pull origin**."
+      ],
+      [
+       "It shows \"changes\" you did not make",
+       "A program or a build wrote files into the project folder.",
+       "Do not commit them. Ask Claude whether they should be kept, ignored or thrown away."
+      ],
+      [
+       "You cannot find a project in **Current Repository**",
+       "It was never copied to this computer.",
+       "Click **File**, then **Clone repository**, pick it from the list, and click **Clone**."
+      ]
+     ]
+    }
+   }
+  ]
+ }
+}

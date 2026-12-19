@@ -1,0 +1,114 @@
+{
+ "order": 420,
+ "chapter": {
+  "title": "When something goes wrong",
+  "subtitle": "The six things you are most likely to see, and the fix for each",
+  "acronyms": [
+   "PR"
+  ],
+  "blocks": [
+   {
+    "callout": {
+     "kind": "note",
+     "label": "In a nutshell",
+     "text": "Almost nothing on GitHub is lost for good, and none of the problems below is your fault. Read what the page says, find it below, and do the fix. When in doubt, copy the message and give it to Claude."
+    }
+   },
+   {
+    "h1": "A red ✗ on a check"
+   },
+   {
+    "p": "**What it means:** one of the automatic tests failed. The change is not in main yet (or, if it is on main, it was found after merging)."
+   },
+   {
+    "steps": [
+     "Do not merge.",
+     "Open the **pull request (PR)** and click the **Checks** tab to see which check failed.",
+     "Tell Claude: \"The checks failed on pull request number … — please find the cause and fix it, don't skip the test.\""
+    ]
+   },
+   {
+    "h1": "\"This branch is out-of-date with the base branch\""
+   },
+   {
+    "p": "**What it means:** main has changed since the pull request was made (usually because another pull request was merged). The pull request needs those changes too."
+   },
+   {
+    "steps": [
+     "If you see an **Update branch** button, click it. The checks run again.",
+     "Or tell Claude: \"Bring this pull request up to date with main.\""
+    ]
+   },
+   {
+    "h1": "\"This branch has conflicts that must be resolved\""
+   },
+   {
+    "p": "**What it means:** the same lines were changed in two places, and GitHub cannot tell which to keep. This usually happens when two pull requests were open at once."
+   },
+   {
+    "steps": [
+     "Do not use the **Resolve conflicts** editor on the website.",
+     "Tell Claude: \"Pull request number … has conflicts with main. Please resolve them and tell me what you chose.\""
+    ]
+   },
+   {
+    "h1": "GitHub Desktop says \"behind\" or shows **Pull origin**"
+   },
+   {
+    "p": "**What it means:** GitHub has newer changes than your computer. Click **Pull origin** (chapter \"GitHub Desktop\")."
+   },
+   {
+    "h1": "\"The job was not started\" … spending limit"
+   },
+   {
+    "p": "**What it means:** a private repository has used up its Actions allowance or your budget. The checks did not fail; they did not run. See chapter \"Money and minutes\": wait for next month, raise the budget, make the repository public if nothing in it is private, or ask Claude to cut the minutes."
+   },
+   {
+    "h1": "\"I think I lost my changes\""
+   },
+   {
+    "p": "**What it means:** almost always, the changes are on another branch or in a pull request that is not merged yet."
+   },
+   {
+    "steps": [
+     "Do not delete anything, and do not click anything that says **force**, **discard** or **reset**.",
+     "On GitHub, open the repository's **Pull requests**, and remove `is:open` from the search box. Look for the work there.",
+     "In GitHub Desktop, click **Current Branch** and look for a branch with the work's name.",
+     "Tell Claude: \"I can't find the work on … — please look in every branch, pull request and the recent history, and don't change anything until you've told me what you found.\""
+    ]
+   },
+   {
+    "callout": {
+     "kind": "tip",
+     "label": "Tip",
+     "text": "GitHub keeps a deleted branch's pull request, with all its changes, forever. A merged pull request also has a **Revert** button that undoes it with a new pull request."
+    }
+   },
+   {
+    "h1": "Troubleshooting"
+   },
+   {
+    "table": {
+     "headers": [
+      "What you see",
+      "What to do"
+     ],
+     "rows": [
+      [
+       "A message not listed here",
+       "Copy it word for word and give it to Claude, with the address of the page."
+      ],
+      [
+       "A yellow dot that never turns green or red",
+       "Open the Actions page. If the run says \"queued\" for over ten minutes, tell Claude."
+      ],
+      [
+       "Something on the page asks you to \"force push\"",
+       "Never do this on main. Ask Claude."
+      ]
+     ]
+    }
+   }
+  ]
+ }
+}

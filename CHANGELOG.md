@@ -5,6 +5,31 @@ why, and the pull request.
 
 ---
 
+## 1.5.1 — 2026-12-19
+
+### A plain-English GitHub guide, on the web and as a PDF (patch — no rule changed)
+
+- **New guide: "Using GitHub — a Plain-English Guide"** (10 chapters: the seven words, the three busy
+  pages with only the spots that matter circled, one-time setup, the routine with Claude, GitHub Desktop,
+  keeping private things private, Actions minutes and a hard-stop budget, tips, what to do when something
+  goes wrong, glossary and cheat sheet). Why: the owner finds GitHub pages "information overload" and asked
+  for one detailed guide, kept in this public repository so there is one always-current copy. Includes the
+  lesson from today: a private repository ran Mac and Windows checks twice per change and used up the
+  Actions allowance; making it public made its checks free; a budget with "Stop usage" is a hard stop.
+  Plan agreed with the owner on 2026-12-19. PR #16.
+- **Source and outputs (P13):** the chapters are JSON in `docs/github-guide/chapters/`; `scripts/build_github_guide.py`
+  writes `guides/GitHub_Guide.md` (with a `--check` drift guard and acronym check, now in CI) and
+  `scripts/build_guides.py` makes the PDF (it can now build one named guide and embed pictures).
+- **The standard's own web page:** `docs/build_reader.py` and `.github/workflows/pages.yml`, copied
+  unchanged from `templates/`, publish the guide at https://ke4con.github.io/Engineering-Standards/ once
+  Settings → Pages → Source is set to GitHub Actions (owner step). The PDF is offered there as a download.
+- **Pictures:** `docs/internal/screenshots/shotlist.json` lists every picture; `docs/screenshots/capture.py`
+  retakes the three AUTO ones from public pages, signed out, in an empty browser profile. Seven LIVE/PHOTO
+  pictures (signed-in settings, GitHub Desktop, the iPad app) are for the owner; the guide shows a
+  placeholder until then.
+- **Findings ledger** started for this repository (`docs/internal/audit/FINDINGS.md`).
+- Other guides' PDFs rebuilt for the version stamp.
+
 ## 1.5.0 — 2026-12-19
 
 - Add P17 for emergency operations. MC-200 Pro planning exposed the risk of asking operators to recall technical settings under stress. Claude and Codex share the same acceptance check. PR #15.

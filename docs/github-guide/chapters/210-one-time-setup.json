@@ -1,0 +1,150 @@
+{
+ "order": 210,
+ "chapter": {
+  "title": "One-time setup",
+  "subtitle": "Two-factor sign-in, fewer emails, merge settings, branch protection, public or private",
+  "acronyms": [
+   "2FA",
+   "PR"
+  ],
+  "blocks": [
+   {
+    "callout": {
+     "kind": "note",
+     "label": "In a nutshell",
+     "text": "Do these once and forget them: turn on **two-factor authentication (2FA)**, trim the notification emails, set each repository to merge commits only and delete branches after merging, and decide whether each repository is public or private."
+    }
+   },
+   {
+    "h1": "Turn on two-factor sign-in"
+   },
+   {
+    "p": "**Two-factor authentication (2FA)** means that signing in needs your password **and** a second proof, such as a code from an app on your phone. GitHub requires it for accounts that change code. If you already set it up, skip this section."
+   },
+   {
+    "steps": [
+     "On any GitHub page, click your picture at the top right, then click **Settings**. You will see your profile settings, with a list down the left side.",
+     "In the left list, under **Access**, click **Password and authentication**.",
+     "In the **Two-factor authentication** section, click **Enable two-factor authentication**.",
+     "Follow the steps on the screen. The easiest second proof is the **GitHub Mobile** app on your phone or iPad, or an authenticator app.",
+     "**Save the recovery codes** GitHub shows you. Print them or keep them with your important papers. They are the only way back in if you lose your phone."
+    ]
+   },
+   {
+    "image": {
+     "path": "../internal/screenshots/settings-2fa.png",
+     "caption": "Settings → Password and authentication, the two-factor section. (Picture to be taken by the owner, signed in.)"
+    }
+   },
+   {
+    "callout": {
+     "kind": "important",
+     "label": "Important",
+     "text": "Never type your recovery codes into a chat, an email or a file in a repository."
+    }
+   },
+   {
+    "h1": "Trim the notification emails"
+   },
+   {
+    "p": "GitHub can send an email for every comment and every check. You only need the ones about you."
+   },
+   {
+    "steps": [
+     "Click your picture at the top right, then **Settings**, then **Notifications** in the left list. (You can also open github.com/settings/notifications.)",
+     "Under **Participating**, choose **Email** if you want an email when someone mentions you or a pull request you are part of changes. This is the useful one.",
+     "Under **Watching**, untick **Email**. You will still see these on GitHub, in your notifications inbox, without the emails.",
+     "Further down, under **Actions**, choose to be told **only about failed workflows**. You then get an email only when a check fails."
+    ]
+   },
+   {
+    "image": {
+     "path": "../internal/screenshots/settings-notifications.png",
+     "caption": "Notification settings. (Picture to be taken by the owner, signed in.)"
+    }
+   },
+   {
+    "callout": {
+     "kind": "tip",
+     "label": "Tip",
+     "text": "For one noisy repository: open it, click **Watch** (or **Unwatch**) near the top right, and pick **Participating and @mentions**."
+    }
+   },
+   {
+    "h1": "Merge settings for each repository"
+   },
+   {
+    "p": "The KE4CON standard keeps a full record of every change, so each repository allows **merge commits only** and **deletes a branch automatically** once it is merged. Claude normally sets this up; here is how to check it."
+   },
+   {
+    "steps": [
+     "Open the repository and click **Settings** (the last tab). You will see the **General** page.",
+     "Scroll down to the **Pull Requests** section.",
+     "**Allow merge commits** — ticked.",
+     "**Allow squash merging** and **Allow rebase merging** — not ticked.",
+     "**Automatically delete head branches** — ticked. (\"Head branch\" is GitHub's name for the pull request's work branch.)",
+     "The page saves each box as you click it. There is no Save button for these."
+    ]
+   },
+   {
+    "image": {
+     "path": "../internal/screenshots/settings-merge.png",
+     "caption": "Settings → General → Pull Requests. (Picture to be taken by the owner, signed in.)"
+    }
+   },
+   {
+    "h1": "What branch protection does"
+   },
+   {
+    "p": "**Branch protection** is a rule on **main** that says \"no change gets in unless its checks are green\". It stops a mistake (yours, Claude's or anyone's) from going straight into the real version. GitHub calls these rules **branch protection rules** or **rulesets**, and they are in the repository's **Settings**. Some kinds need a paid plan on private repositories. You do not have to set them up yourself: ask Claude, and Claude will explain what it changes before it does it."
+   },
+   {
+    "callout": {
+     "kind": "note",
+     "label": "Say to Claude",
+     "text": "\"Check this repository's merge settings and branch protection against the KE4CON standard, and tell me in plain words what you would change before you change it.\""
+    }
+   },
+   {
+    "h1": "Public or private?"
+   },
+   {
+    "p": "A **public** repository can be read by anyone on the internet; only you can change it. A **private** repository can be seen only by you and the people you invite. Chapter \"Keeping private things private\" explains how to choose, and chapter \"Money and minutes\" explains why public repositories cost nothing to check."
+   },
+   {
+    "h1": "Troubleshooting"
+   },
+   {
+    "table": {
+     "headers": [
+      "What you see",
+      "What it means",
+      "What to do"
+     ],
+     "rows": [
+      [
+       "You do not see **Settings** in your repository",
+       "You are not signed in, or you are not the owner.",
+       "Sign in. If it still does not show, the repository belongs to another account."
+      ],
+      [
+       "You lost the phone with your two-factor app",
+       "Your recovery codes are the way back in.",
+       "On the sign-in page, choose to use a recovery code and type one of the codes you saved."
+      ],
+      [
+       "You still get too many emails",
+       "You are \"watching\" many repositories.",
+       "Open github.com/watching and choose **Unwatch** for the ones you do not need, or set them to **Participating and @mentions**."
+      ],
+      [
+       "A merge-setting box will not stay ticked",
+       "At least one way of merging must be allowed.",
+       "Tick **Allow merge commits** first, then untick the other two."
+      ]
+     ]
+    }
+   }
+  ]
+ }
+}

@@ -40,4 +40,12 @@ tested, recorded and documented. It contains no project code.
 - `guides/*.md` → `guides/*.pdf` — printable how-to guides for Jim. The `.md` is the source; rebuild the
   PDF with `python scripts/build_guides.py` in the same PR as any change, and commit both. Keep each guide
   in step with the documents it describes (e.g. ADOPTION.md "How the standard grows").
+- `docs/github-guide/chapters/*.json` — the source of the GitHub Guide. `python scripts/build_github_guide.py`
+  writes `guides/GitHub_Guide.md` (never edit that file by hand; `--check` is the CI drift guard), then
+  `python scripts/build_guides.py GitHub_Guide` makes the PDF. The same JSON is the web page:
+  `docs/build_reader.py` + `.github/workflows/pages.yml` (copies of the templates — keep them identical),
+  published at https://ke4con.github.io/Engineering-Standards/. Pictures: `docs/internal/screenshots/shotlist.json`;
+  `python docs/screenshots/capture.py` retakes the AUTO ones (public pages, signed out — never billing,
+  private repositories or personal details).
+- `docs/internal/audit/FINDINGS.md` — this repository's findings ledger.
 - `CHANGELOG.md` — history of the standard.

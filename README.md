@@ -1,6 +1,6 @@
 # KE4CON Engineering Standard
 
-**Version 1.5.0** · Owner: Jim Rospopo, KE4CON · Applies to every KE4CON project — past, present and future.
+**Version 1.5.1** · Owner: Jim Rospopo, KE4CON · Applies to every KE4CON project — past, present and future.
 
 One set of engineering and design principles, one quality assurance (QA) process, one audit trail and one
 development workflow, kept in one place so every project works the same way. Each project adopts this
@@ -15,6 +15,11 @@ standard and adds only what is unique to it.
 > the step-by-step procedure (with the exact words to say to Claude) for adding a new test procedure,
 > audit method, principle or kind of record to this standard, and rolling it out to every project.
 
+> **Using GitHub — a Plain-English Guide:** read it on the web at
+> <https://ke4con.github.io/Engineering-Standards/> (works on an iPad, even offline once opened), or print
+> [guides/GitHub_Guide.pdf](guides/GitHub_Guide.pdf). Every busy GitHub page with only the spots that matter
+> circled, the everyday routine with Claude, and what to do when something goes wrong.
+
 ## The documents
 
 | Document | What it covers |
@@ -28,7 +33,7 @@ standard and adds only what is unique to it.
 | [DISTRIBUTION.md](DISTRIBUTION.md) | **Code signing and distribution** — how every app is built, signed and shipped (no secrets — names and patterns only). |
 | [STACK-DOTNET.md](STACK-DOTNET.md) | **C# / .NET / Avalonia rules** — the stack-specific lessons (applies to .NET projects only). |
 | [ADOPTION.md](ADOPTION.md) | **How a project adopts the standard**, and the register of every KE4CON project and its status. |
-| [guides/](guides/) | **Printable step-by-step guides** (PDF, built from the `.md` beside it with `scripts/build_guides.py`). |
+| [guides/](guides/) | **Printable step-by-step guides** (PDF, built from the `.md` beside it with `scripts/build_guides.py`). The GitHub Guide's `.md` is itself generated from `docs/github-guide/chapters/*.json` by `scripts/build_github_guide.py`, and the same chapters are the web page. |
 | [templates/](templates/) | Drop-in files: the CLAUDE.md section, changelog, findings ledger, CI check, `.gitattributes`, the `docs/build_all.py` rebuild-and-drift-guard script, the web manuals reader (`build_reader.py` + `pages.yml`), the guide PDF maker (`make_pdf.py` + `word_pdf.ps1`), and the user-level Claude file for your own computers. |
 | [CHANGELOG.md](CHANGELOG.md) | Every change to this standard, newest first. |
 

@@ -1,0 +1,129 @@
+{
+ "order": 120,
+ "chapter": {
+  "title": "Finding your way around the busy pages",
+  "subtitle": "The repository page, the pull-request page and the Actions (checks) page — only the circled spots matter",
+  "acronyms": [
+   "PR"
+  ],
+  "blocks": [
+   {
+    "callout": {
+     "kind": "note",
+     "label": "In a nutshell",
+     "text": "Three pages matter: the repository's front page, a pull request, and the Actions page where the checks run. On each, only three or four spots matter. They are circled and numbered in the pictures below. Ignore everything else."
+    }
+   },
+   {
+    "p": "The pictures in this chapter come from this guide's own public repository. Yours will look the same, except that you will see your own picture at the top right instead of **Sign in**, and a **Settings** tab at the end of the row of tabs."
+   },
+   {
+    "h1": "The repository's front page"
+   },
+   {
+    "p": "To get there: open github.com, click your picture at the top right, click **Repositories**, then click the project's name. You will see a list of folders and files."
+   },
+   {
+    "image": {
+     "path": "../internal/screenshots/repo-home.png",
+     "caption": "The repository's front page. Only the four circled spots matter."
+    }
+   },
+   {
+    "steps": [
+     "**Pull requests** — the list of changes waiting for you. The number beside it says how many are open.",
+     "**Actions** — the checks. Open it when you want to see whether checks passed or are still running.",
+     "**The branch button** — it should say **main**. If it says something else, you are looking at a work-in-progress copy. Click it and pick **main**.",
+     "**The check mark beside the latest change** — green ✓ means the checks passed on main; red ✗ means something failed; a yellow dot means they are still running."
+    ]
+   },
+   {
+    "p": "Everything else — Issues, Projects, Security, Insights, Fork, Star, the green **Code** button, the file list — can be ignored for everyday use."
+   },
+   {
+    "h1": "A pull request"
+   },
+   {
+    "p": "To get there: on the repository page, click **Pull requests**, then click the title of the **pull request (PR)**."
+   },
+   {
+    "image": {
+     "path": "../internal/screenshots/pr-page.png",
+     "caption": "A pull request. This one is already finished, so its badge says Merged."
+    }
+   },
+   {
+    "steps": [
+     "**The state badge** under the title: green **Open** (waiting for you), gray **Draft** (Claude is still working on it), purple **Merged** (done), red **Closed** (abandoned).",
+     "**Checks** tab — the list of checks and whether each passed.",
+     "**Files changed** tab — every line that changed. Green lines were added, red lines were removed. You do not have to read it; the summary at the top of the Conversation tab tells you what changed in plain words.",
+     "**The checks line** — \"All checks have passed\" (or, after merging, \"1 check passed\") is what you are looking for."
+    ]
+   },
+   {
+    "p": "On an open pull request, scroll to the bottom. There you will find the box with the merge button (next picture)."
+   },
+   {
+    "image": {
+     "path": "../internal/screenshots/pr-open-merge-box.png",
+     "caption": "The bottom of an open pull request: the checks line and the Merge pull request button. (Picture to be taken by the owner, signed in.)"
+    }
+   },
+   {
+    "h1": "The Actions (checks) page"
+   },
+   {
+    "p": "To get there: on the repository page, click **Actions**. Each row is one run of the checks."
+   },
+   {
+    "image": {
+     "path": "../internal/screenshots/actions-page.png",
+     "caption": "The Actions page. The newest run is at the top."
+    }
+   },
+   {
+    "steps": [
+     "**The status icon** — green check mark passed, red ✗ failed, yellow dot still running, gray circle with a line through it cancelled or skipped.",
+     "**The title** — which change was checked. Click it to see the details of that run.",
+     "**The branch** — **main** means the change was already merged; any other name means it was a pull request."
+    ]
+   },
+   {
+    "callout": {
+     "kind": "tip",
+     "label": "Tip",
+     "text": "You do not need to understand a red run. Copy its title and tell Claude: \"The checks failed on this — please find out why and fix it.\""
+    }
+   },
+   {
+    "h1": "Troubleshooting"
+   },
+   {
+    "table": {
+     "headers": [
+      "What you see",
+      "What it means",
+      "What to do"
+     ],
+     "rows": [
+      [
+       "You cannot see a **Settings** tab",
+       "You are not signed in, or the repository belongs to someone else.",
+       "Click **Sign in** at the top right. Settings shows only for repositories you own."
+      ],
+      [
+       "The branch button does not say **main**",
+       "You clicked into another branch.",
+       "Click the branch button and choose **main**."
+      ],
+      [
+       "The page looks different from the picture",
+       "GitHub changes its pages from time to time.",
+       "Look for the same words (Pull requests, Actions, Checks, Merged). The words change far less often than the layout."
+      ]
+     ]
+    }
+   }
+  ]
+ }
+}
