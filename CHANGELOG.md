@@ -5,6 +5,17 @@ why, and the pull request.
 
 ---
 
+## 1.5.2 — 2026-12-19
+
+### Printable guides in the house colors (patch — no rule changed)
+
+- `scripts/build_guides.py` used an older navy (`#1F3864`) and gold (`#C9A227`) for the PDFs in `guides/`,
+  not Look B's navy `#1F3A5F` and gold `#D9A521` (DOCUMENTATION.md, "House visual style"). Now it uses the
+  Look B values for colors, headings, notes and fonts (Segoe UI first, Consolas for code). Why: found while
+  building the GitHub Guide (findings ledger, 2026-12-19); the house style applies to every document.
+- `scripts/check_standard.py` now fails if the builder's navy or gold differ from DOCUMENTATION.md's table
+  (regression check). All three guide PDFs rebuilt. PR #17.
+
 ## 1.5.1 — 2026-12-19
 
 ### A plain-English GitHub guide, on the web and as a PDF (patch — no rule changed)
