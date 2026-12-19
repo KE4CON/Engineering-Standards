@@ -23,7 +23,7 @@
    {
     "steps": [
      "Do not merge.",
-     "Open the **pull request (PR)** and click the **Checks** tab to see which check failed.",
+     "Open the ==**pull request (PR)**== and click the **Checks** tab to see which check failed.",
      "Tell Claude: \"The checks failed on pull request number … — please find the cause and fix it, don't skip the test.\""
     ]
    },

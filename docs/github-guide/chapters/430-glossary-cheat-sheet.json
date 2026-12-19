@@ -90,7 +90,7 @@
        "Bring GitHub's new changes down to your computer."
       ],
       [
-       "**Pull request (PR)**",
+       "==**Pull request (PR)**==",
        "A request to bring a branch's changes into main, with the summary, checks and discussion."
       ],
       [
@@ -126,7 +126,7 @@
        "A bookmark on someone's repository. Not needed."
       ],
       [
-       "**Two-factor authentication (2FA)**",
+       "==**Two-factor authentication (2FA)**==",
        "Signing in with your password plus a second proof, such as a code from your phone."
       ],
       [

@@ -44,7 +44,7 @@
     "h1": "A pull request"
    },
    {
-    "p": "To get there: on the repository page, click **Pull requests**, then click the title of the **pull request (PR)**."
+    "p": "To get there: on the repository page, click **Pull requests**, then click the title of the ==**pull request (PR)**==."
    },
    {
     "image": {

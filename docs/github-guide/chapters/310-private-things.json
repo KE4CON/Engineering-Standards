@@ -92,7 +92,7 @@
     "steps": [
      "**Make it useless first.** Change the password, or cancel the key or token and make a new one, at the service it belongs to. This is the step that actually protects you; deleting the file later does not, because the history keeps a copy.",
      "Tell Claude exactly what slipped in and where: \"I put my … in the repository. I've already changed it. Please remove it and tell me whether the history needs cleaning.\"",
-     "Claude removes it with a **pull request (PR)**, and tells you whether the old history needs a deeper clean. A history clean rewrites the project's record, so Claude will ask you first.",
+     "Claude removes it with a ==**pull request (PR)**==, and tells you whether the old history needs a deeper clean. A history clean rewrites the project's record, so Claude will ask you first.",
      "Write it in the findings ledger, so the same slip is caught next time."
     ]
    },

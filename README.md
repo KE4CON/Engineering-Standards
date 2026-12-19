@@ -1,6 +1,6 @@
 # KE4CON Engineering Standard
 
-**Version 1.5.2** · Owner: Jim Rospopo, KE4CON · Applies to every KE4CON project — past, present and future.
+**Version 1.5.3** · Owner: Jim Rospopo, KE4CON · Applies to every KE4CON project — past, present and future.
 
 One set of engineering and design principles, one quality assurance (QA) process, one audit trail and one
 development workflow, kept in one place so every project works the same way. Each project adopts this

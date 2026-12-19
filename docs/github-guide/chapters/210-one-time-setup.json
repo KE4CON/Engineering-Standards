@@ -12,7 +12,7 @@
     "callout": {
      "kind": "note",
      "label": "In a nutshell",
-     "text": "Do these once and forget them: turn on **two-factor authentication (2FA)**, trim the notification emails, set each repository to merge commits only and delete branches after merging, and decide whether each repository is public or private."
+     "text": "Do these once and forget them: turn on ==**two-factor authentication (2FA)**==, trim the notification emails, set each repository to merge commits only and delete branches after merging, and decide whether each repository is public or private."
     }
    },
    {

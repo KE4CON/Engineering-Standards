@@ -5,6 +5,21 @@ why, and the pull request.
 
 ---
 
+## 1.5.3 — 2026-12-19
+
+### The web reader shows acronym highlights (patch — template fix, no rule changed)
+
+- `templates/build_reader.py` now turns `==…==` in chapter JSON into the yellow acronym highlight
+  (`<mark class="acro">`, `#FFE680`). Why: the reader escaped HTML, so on the web the first definition of
+  an acronym showed only in bold, against DOCUMENTATION.md's highlight rule (found building the GitHub
+  Guide, findings ledger 2026-12-19). Code spans and text like `a == b` (spaces inside) are left alone.
+- DOCUMENTATION.md ("Audience & voice") names `==…==` as the chapter-JSON way to write the highlight.
+  Projects that adopt this reader also teach their Word build (`style.py`) to map `==…==` to a yellow
+  highlight, in the same PR, so the Word/PDF guides never show the `==` marks.
+- The GitHub Guide's chapters now mark each first definition `==**expansion (ACR)**==`;
+  `scripts/build_github_guide.py --check` fails when it is missing or used twice (both tried).
+  `docs/build_reader.py` updated as an exact copy of the template. PR #18.
+
 ## 1.5.2 — 2026-12-19
 
 ### Printable guides in the house colors (patch — no rule changed)
